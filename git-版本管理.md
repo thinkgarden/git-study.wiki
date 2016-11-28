@@ -2,12 +2,21 @@
 
 Git仓库有三个主要组成——工作目录，缓存区和提交历史。这张图有助于理解每个命令到底产生了哪些影响。当你阅读的时候，牢记这张图。
 
-Git 文件状态分为 unstaged
+Git 有三种状态，你的文件可能处于其中之一：已提交（committed）、已修改（modified）和已暂存（staged）。 已提交表示数据已经安全的保存在本地数据库中。 已修改表示修改了文件，但还没保存到数据库中。 已暂存表示对一个已修改文件的当前版本做了标记，使之包含在下次提交的快照中。
+
+基本的 Git 工作流程如下：
+
+1.在工作目录中修改文件。
+
+2.暂存文件，将文件的快照放入暂存区域。
+
+3.提交更新，找到暂存区域的文件，将快照永久性存储到 Git 仓库目录。
+
 
 > There could be only three categories of files when we make local changes:
 
-Type 1. Staged Tracked files
+  Type 1. Staged Tracked files
 
-Type 2. Unstaged Tracked files
+  Type 2. Unstaged Tracked files
 
-Type 3. Unstaged UnTracked files a.k.a UnTracked files
+  Type 3. Unstaged UnTracked files a.k.a UnTracked files
